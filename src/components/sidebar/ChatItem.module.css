@@ -1,0 +1,65 @@
+
+.chatItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  position: relative;
+}
+
+.chatItem:hover {
+  background-color: var(--color-bg-secondary);
+}
+
+.chatItem.active {
+  background-color: var(--color-bg-secondary);
+  border-left: 3px solid var(--color-accent);
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  color: var(--color-text-primary);
+  font-weight: 500;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.date {
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+  background-color: inherit;
+}
+
+.actionButton {
+  padding: 4px;
+  border-radius: 4px;
+  color: var(--color-text-muted);
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.actionButton:hover {
+  background-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.actionButton svg {
+  width: 16px;
+  height: 16px;
+}
